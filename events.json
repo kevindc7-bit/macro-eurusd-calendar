@@ -7,6 +7,14 @@
   "previous": "",
   "title": "Congressional Elections"
  },
+ "05192b29a3f3abd8f471@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-03T04:00:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "ECB President Lagarde Speaks"
+ },
  "06c1f2feeab5d902f2e5@macro-eurusd": {
   "country": "EUR",
   "date": "2026-10-30T05:00:00-04:00",
@@ -87,6 +95,14 @@
   "previous": "56.0",
   "title": "Flash Manufacturing PMI"
  },
+ "2f89a3e53829c8b9ac1a@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "forecast": "2.6%",
+  "impact": "Medium",
+  "previous": "2.5%",
+  "title": "Core CPI Flash Estimate y/y"
+ },
  "31c887edc0c14fb79382@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-08T08:30:00-04:00",
@@ -94,6 +110,14 @@
   "impact": "Medium",
   "previous": "197K",
   "title": "Unemployment Claims"
+ },
+ "337b3ed70c66e6fa02b7@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "92K",
+  "impact": "High",
+  "previous": "165K",
+  "title": "Non-Farm Employment Change"
  },
  "33aa9b87956f35395a33@macro-eurusd": {
   "country": "USD",
@@ -126,6 +150,14 @@
   "impact": "Medium",
   "previous": "46.3",
   "title": "Prelim UoM Consumer Sentiment"
+ },
+ "37a64b02bc96ad5ec6a5@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-03T10:00:00-05:00",
+  "forecast": "54.6",
+  "impact": "Medium",
+  "previous": "54.5",
+  "title": "ISM Services PMI"
  },
  "38cc4900a45207b71b09@macro-eurusd": {
   "country": "USD",
@@ -239,6 +271,14 @@
   "previous": "0.2%",
   "title": "Core PCE Price Index m/m"
  },
+ "70097d5aea544ffbbf4d@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-11-30T11:30:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "ECB President Lagarde Speaks"
+ },
  "70cd8f0069a451d00756@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-27T10:00:00-04:00",
@@ -262,6 +302,14 @@
   "impact": "Medium",
   "previous": "4.7%",
   "title": "Prelim UoM Inflation Expectations"
+ },
+ "786fa356077a3729c715@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "4.1%",
+  "impact": "High",
+  "previous": "4.1%",
+  "title": "Unemployment Rate"
  },
  "79279910c4e00f60de08@macro-eurusd": {
   "country": "EUR",
@@ -287,6 +335,30 @@
   "previous": "",
   "title": "FOMC Member Waller Speaks"
  },
+ "7d0110150aaa91e08e49@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-04T10:00:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "4.3%",
+  "title": "Prelim UoM Inflation Expectations"
+ },
+ "7f004e4c7e8d2492a6f9@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-11-30T02:29:00-05:00",
+  "forecast": "-0.3%",
+  "impact": "Medium",
+  "previous": "-0.2%",
+  "title": "German Prelim CPI m/m"
+ },
+ "86bf6305939d221fe4d2@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-02T03:40:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "ECB President Lagarde Speaks"
+ },
  "92c64c432eb430a19fe4@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-09T10:00:00-04:00",
@@ -294,6 +366,14 @@
   "impact": "Medium",
   "previous": "47.8",
   "title": "Prelim UoM Consumer Sentiment"
+ },
+ "93900520c5c61651ca94@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "forecast": "55.2",
+  "impact": "Medium",
+  "previous": "55.5",
+  "title": "ISM Manufacturing PMI"
  },
  "9566bd0c5a647aae6e80@macro-eurusd": {
   "country": "USD",
@@ -359,6 +439,14 @@
   "previous": "53.8",
   "title": "German Flash Manufacturing PMI"
  },
+ "a21ea861587ec648b404@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-04T08:30:00-05:00",
+  "forecast": "0.3%",
+  "impact": "High",
+  "previous": "0.4%",
+  "title": "Average Hourly Earnings m/m"
+ },
  "a57109d88311699b2e41@macro-eurusd": {
   "country": "USD",
   "date": "2026-11-13T08:30:00-05:00",
@@ -374,6 +462,14 @@
   "impact": "Medium",
   "previous": "",
   "title": "EU Economic Summit"
+ },
+ "a7a7bc0dd842b5c6bf0a@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-01T10:00:00-05:00",
+  "forecast": "7.49M",
+  "impact": "Medium",
+  "previous": "7.52M",
+  "title": "JOLTS Job Openings"
  },
  "a8d0e5a5f2a7a6e3e5a3@macro-eurusd": {
   "country": "EUR",
@@ -655,6 +751,14 @@
   "previous": "0.9%",
   "title": "Employment Cost Index q/q"
  },
+ "f33f1451095871e40178@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-01T05:00:00-05:00",
+  "forecast": "3.8%",
+  "impact": "Medium",
+  "previous": "4.0%",
+  "title": "CPI Flash Estimate y/y"
+ },
  "f45ea02886569a925730@macro-eurusd": {
   "country": "USD",
   "date": "2026-11-10T08:30:00-05:00",
@@ -662,6 +766,14 @@
   "impact": "High",
   "previous": "0.6%",
   "title": "CPI m/m"
+ },
+ "f6481a48cc1ecfa33546@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-04T10:00:00-05:00",
+  "forecast": "53.1",
+  "impact": "Medium",
+  "previous": "51.0",
+  "title": "Prelim UoM Consumer Sentiment"
  },
  "f6ae68db3a2d8fdc7756@macro-eurusd": {
   "country": "EUR",
