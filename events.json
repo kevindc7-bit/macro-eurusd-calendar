@@ -114,7 +114,7 @@
  "337b3ed70c66e6fa02b7@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-04T08:30:00-05:00",
-  "forecast": "92K",
+  "forecast": "94K",
   "impact": "High",
   "previous": "165K",
   "title": "Non-Farm Employment Change"
@@ -134,6 +134,14 @@
   "impact": "High",
   "previous": "",
   "title": "FOMC Statement"
+ },
+ "35b7db7d56e3dafaf9f8@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-11-29T06:15:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "Spanish Parliamentary Election"
  },
  "35c4f5d10bec46ab9cb9@macro-eurusd": {
   "country": "EUR",
@@ -370,7 +378,7 @@
  "93900520c5c61651ca94@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
-  "forecast": "55.2",
+  "forecast": "55.0",
   "impact": "Medium",
   "previous": "55.5",
   "title": "ISM Manufacturing PMI"
@@ -466,7 +474,7 @@
  "a7a7bc0dd842b5c6bf0a@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-01T10:00:00-05:00",
-  "forecast": "7.49M",
+  "forecast": "7.44M",
   "impact": "Medium",
   "previous": "7.52M",
   "title": "JOLTS Job Openings"
@@ -770,7 +778,7 @@
  "f6481a48cc1ecfa33546@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-04T10:00:00-05:00",
-  "forecast": "53.1",
+  "forecast": "53.4",
   "impact": "Medium",
   "previous": "51.0",
   "title": "Prelim UoM Consumer Sentiment"
