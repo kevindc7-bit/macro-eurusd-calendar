@@ -7,6 +7,14 @@
   "previous": "",
   "title": "Congressional Elections"
  },
+ "0415c1a1e41842c298df@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "3.7%",
+  "impact": "High",
+  "previous": "3.7%",
+  "title": "CPI y/y"
+ },
  "05192b29a3f3abd8f471@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-03T04:00:00-05:00",
@@ -46,6 +54,14 @@
   "impact": "High",
   "previous": "",
   "title": "FOMC Meeting Minutes"
+ },
+ "18b5761ca5a73d866aee@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "Core CPI m/m"
  },
  "1e4e6d429c1b3dec3c7d@macro-eurusd": {
   "country": "USD",
@@ -94,6 +110,14 @@
   "impact": "Medium",
   "previous": "56.0",
   "title": "Flash Manufacturing PMI"
+ },
+ "2c86bb774b080a11d13a@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Economic Projections"
  },
  "2f89a3e53829c8b9ac1a@macro-eurusd": {
   "country": "EUR",
@@ -271,6 +295,14 @@
   "previous": "54.2",
   "title": "German Flash Manufacturing PMI"
  },
+ "617a8ec2e2c2f89336c8@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-09T14:30:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Press Conference"
+ },
  "6fdf8defc2716333a7e0@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-29T08:30:00-04:00",
@@ -326,6 +358,14 @@
   "impact": "Medium",
   "previous": "",
   "title": "EU Economic Summit"
+ },
+ "7a3c99764450c47f08e7@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-07T08:30:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "ECB President-Designate Hernandez de Cos Speaks"
  },
  "7c40553c3bffc9d77a76@macro-eurusd": {
   "country": "USD",
@@ -399,6 +439,14 @@
   "previous": "1.5%",
   "title": "Advance GDP q/q"
  },
+ "99c94f91ae71e203e09a@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "-0.1%",
+  "impact": "High",
+  "previous": "0.4%",
+  "title": "CPI m/m"
+ },
  "9abcf4868afecd6198b1@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-29T08:30:00-04:00",
@@ -463,6 +511,14 @@
   "previous": "1.3%",
   "title": "PPI m/m"
  },
+ "a68d6f1d505768a3a007@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-11T14:00:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "FOMC Member Waller Speaks"
+ },
  "a77efdf0eee399607825@macro-eurusd": {
   "country": "EUR",
   "date": "2026-10-14T06:15:00-04:00",
@@ -518,6 +574,14 @@
   "impact": "High",
   "previous": "3.4%",
   "title": "Prelim GDP q/q"
+ },
+ "b365d9bf67fbf4fe3f4d@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-09T04:10:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "ECB President Lagarde Speaks"
  },
  "b3aefc074d295945ce79@macro-eurusd": {
   "country": "USD",
@@ -598,6 +662,14 @@
   "impact": "High",
   "previous": "0.7%",
   "title": "Core PPI m/m"
+ },
+ "c810ddec7cf8e0e22f4c@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "4.25%",
+  "impact": "High",
+  "previous": "4.00%",
+  "title": "Federal Funds Rate"
  },
  "c9d666033caa075d8885@macro-eurusd": {
   "country": "EUR",
@@ -719,6 +791,14 @@
   "previous": "3.8%",
   "title": "CPI Flash Estimate y/y"
  },
+ "e8cd9267fe9b2a309041@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-09T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Statement"
+ },
  "e90a6f140871c143f2bc@macro-eurusd": {
   "country": "USD",
   "date": "2026-11-25T08:30:00-05:00",
@@ -734,6 +814,14 @@
   "impact": "Medium",
   "previous": "",
   "title": "ECB President Lagarde Speaks"
+ },
+ "ee5042b6055cc42c1d11@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-10T08:30:00-05:00",
+  "forecast": "2.9%",
+  "impact": "High",
+  "previous": "2.6%",
+  "title": "Core CPI y/y"
  },
  "ef254651dcc5f99fcdb9@macro-eurusd": {
   "country": "USD",
