@@ -7,6 +7,14 @@
   "previous": "",
   "title": "Congressional Elections"
  },
+ "037ea6c2486a7684bfdd@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-17T08:45:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "ECB Press Conference"
+ },
  "0415c1a1e41842c298df@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-10T08:30:00-05:00",
@@ -14,6 +22,14 @@
   "impact": "High",
   "previous": "3.7%",
   "title": "CPI y/y"
+ },
+ "043ead71330821cef8b2@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-16T03:15:00-05:00",
+  "forecast": "48.0",
+  "impact": "Medium",
+  "previous": "47.9",
+  "title": "French Flash Manufacturing PMI"
  },
  "05192b29a3f3abd8f471@macro-eurusd": {
   "country": "EUR",
@@ -38,6 +54,14 @@
   "impact": "Medium",
   "previous": "194K",
   "title": "Unemployment Claims"
+ },
+ "148199bc2cac5cfee43b@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-16T03:15:00-05:00",
+  "forecast": "48.1",
+  "impact": "Medium",
+  "previous": "46.6",
+  "title": "French Flash Services PMI"
  },
  "1673b5ea31d2e9702afb@macro-eurusd": {
   "country": "USD",
@@ -198,6 +222,14 @@
   "impact": "High",
   "previous": "0.2%",
   "title": "Core PPI m/m"
+ },
+ "3a8631df0801bbd96904@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-18T10:00:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "3.5%",
+  "title": "Revised UoM Inflation Expectations"
  },
  "3ce1a93423a8f1514dc6@macro-eurusd": {
   "country": "USD",
@@ -407,6 +439,14 @@
   "previous": "-0.2%",
   "title": "German Prelim CPI m/m"
  },
+ "8029f95e0d9bb706ae96@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "forecast": "-0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "PPI m/m"
+ },
  "86bf6305939d221fe4d2@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-02T03:40:00-05:00",
@@ -414,6 +454,14 @@
   "impact": "Medium",
   "previous": "",
   "title": "ECB President Lagarde Speaks"
+ },
+ "87f220075438a5cd9aca@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "forecast": "2.90%",
+  "impact": "High",
+  "previous": "2.65%",
+  "title": "Main Refinancing Rate"
  },
  "92c64c432eb430a19fe4@macro-eurusd": {
   "country": "USD",
@@ -431,6 +479,14 @@
   "previous": "55.5",
   "title": "ISM Manufacturing PMI"
  },
+ "952ab31ff59082e2d75d@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-15T08:30:00-05:00",
+  "forecast": "0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "Core PPI m/m"
+ },
  "9566bd0c5a647aae6e80@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-22T08:30:00-04:00",
@@ -446,6 +502,14 @@
   "impact": "High",
   "previous": "1.5%",
   "title": "Advance GDP q/q"
+ },
+ "9823d621140b24a044c1@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-18T06:15:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "EU Economic Summit"
  },
  "99c94f91ae71e203e09a@macro-eurusd": {
   "country": "USD",
@@ -511,6 +575,14 @@
   "previous": "0.4%",
   "title": "Average Hourly Earnings m/m"
  },
+ "a23b5a7c9e34d12e6500@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-16T03:30:00-05:00",
+  "forecast": "54.8",
+  "impact": "Medium",
+  "previous": "55.0",
+  "title": "German Flash Manufacturing PMI"
+ },
  "a57109d88311699b2e41@macro-eurusd": {
   "country": "USD",
   "date": "2026-11-13T08:30:00-05:00",
@@ -550,6 +622,22 @@
   "impact": "High",
   "previous": "2.65%",
   "title": "Main Refinancing Rate"
+ },
+ "ac7b81b2682193e6a67d@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-16T03:30:00-05:00",
+  "forecast": "54.7",
+  "impact": "Medium",
+  "previous": "54.0",
+  "title": "German Flash Services PMI"
+ },
+ "ad5caa80226ec84b7f05@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-17T08:30:00-05:00",
+  "forecast": "11.8",
+  "impact": "Medium",
+  "previous": "6.3",
+  "title": "Philly Fed Manufacturing Index"
  },
  "adc2d9f387dd6993ce03@macro-eurusd": {
   "country": "EUR",
@@ -631,6 +719,14 @@
   "previous": "",
   "title": "ECB President Lagarde Speaks"
  },
+ "c25468f3e8ab2c88647e@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "forecast": "-0.1%",
+  "impact": "High",
+  "previous": "0.6%",
+  "title": "Core Retail Sales m/m"
+ },
  "c2ca83cd0f0dfe8de38c@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-09T10:00:00-04:00",
@@ -679,6 +775,22 @@
   "previous": "4.00%",
   "title": "Federal Funds Rate"
  },
+ "c92a13bf342a025cca3a@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-17T08:15:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "Monetary Policy Statement"
+ },
+ "c9b176589aaeba3fcd5d@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-16T08:30:00-05:00",
+  "forecast": "0.0%",
+  "impact": "High",
+  "previous": "0.2%",
+  "title": "Retail Sales m/m"
+ },
  "c9d666033caa075d8885@macro-eurusd": {
   "country": "EUR",
   "date": "2026-10-23T03:15:00-04:00",
@@ -710,6 +822,14 @@
   "impact": "Medium",
   "previous": "",
   "title": "ECB President Lagarde Speaks"
+ },
+ "ce578da37a458945cca8@macro-eurusd": {
+  "country": "EUR",
+  "date": "2026-12-17T06:15:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "EU Economic Summit"
  },
  "d00c40d7b86ffe18baa1@macro-eurusd": {
   "country": "USD",
@@ -838,6 +958,14 @@
   "impact": "High",
   "previous": "0.4%",
   "title": "CPI m/m"
+ },
+ "ef8d6d18136c56719983@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-18T10:00:00-05:00",
+  "forecast": "55.8",
+  "impact": "Medium",
+  "previous": "55.7",
+  "title": "Revised UoM Consumer Sentiment"
  },
  "f1ba87202bb363bfb00d@macro-eurusd": {
   "country": "USD",
