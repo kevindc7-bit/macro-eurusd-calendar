@@ -26,7 +26,7 @@
  "043ead71330821cef8b2@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-16T03:15:00-05:00",
-  "forecast": "48.0",
+  "forecast": "47.9",
   "impact": "Medium",
   "previous": "47.9",
   "title": "French Flash Manufacturing PMI"
@@ -442,7 +442,7 @@
  "8029f95e0d9bb706ae96@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-15T08:30:00-05:00",
-  "forecast": "-0.2%",
+  "forecast": "-0.1%",
   "impact": "High",
   "previous": "0.3%",
   "title": "PPI m/m"
@@ -626,7 +626,7 @@
  "ac7b81b2682193e6a67d@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-16T03:30:00-05:00",
-  "forecast": "54.7",
+  "forecast": "54.6",
   "impact": "Medium",
   "previous": "54.0",
   "title": "German Flash Services PMI"
@@ -634,7 +634,7 @@
  "ad5caa80226ec84b7f05@macro-eurusd": {
   "country": "USD",
   "date": "2026-12-17T08:30:00-05:00",
-  "forecast": "11.8",
+  "forecast": "12.3",
   "impact": "Medium",
   "previous": "6.3",
   "title": "Philly Fed Manufacturing Index"
