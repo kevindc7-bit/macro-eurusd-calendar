@@ -151,6 +151,14 @@
   "previous": "2.5%",
   "title": "Core CPI Flash Estimate y/y"
  },
+ "3082db64e7e9dc062f3f@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-23T08:30:00-05:00",
+  "forecast": "0.2%",
+  "impact": "High",
+  "previous": "0.3%",
+  "title": "Core PCE Price Index m/m"
+ },
  "31c887edc0c14fb79382@macro-eurusd": {
   "country": "USD",
   "date": "2026-10-08T08:30:00-04:00",
@@ -671,6 +679,14 @@
   "previous": "3.4%",
   "title": "Prelim GDP q/q"
  },
+ "b12afa1177c528e4f1d6@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-23T08:30:00-05:00",
+  "forecast": "4.3%",
+  "impact": "High",
+  "previous": "4.3%",
+  "title": "Final GDP q/q"
+ },
  "b365d9bf67fbf4fe3f4d@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-09T04:10:00-05:00",
@@ -823,6 +839,14 @@
   "previous": "",
   "title": "ECB President Lagarde Speaks"
  },
+ "cdd817d8ca19780a601e@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-23T08:30:00-05:00",
+  "forecast": "1.9%",
+  "impact": "Medium",
+  "previous": "1.9%",
+  "title": "Final GDP Price Index q/q"
+ },
  "ce578da37a458945cca8@macro-eurusd": {
   "country": "EUR",
   "date": "2026-12-17T06:15:00-05:00",
@@ -870,6 +894,14 @@
   "impact": "Medium",
   "previous": "20.9",
   "title": "Philly Fed Manufacturing Index"
+ },
+ "dd92fa5e9510685a6abc@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-22T10:00:00-05:00",
+  "forecast": "101.6",
+  "impact": "Medium",
+  "previous": "103.3",
+  "title": "CB Consumer Confidence"
  },
  "dfd8747edf319c749529@macro-eurusd": {
   "country": "USD",
