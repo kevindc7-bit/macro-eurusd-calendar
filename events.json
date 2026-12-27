@@ -703,6 +703,14 @@
   "previous": "7.08M",
   "title": "JOLTS Job Openings"
  },
+ "b434a344d81fc4fc16b6@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-30T14:00:00-05:00",
+  "forecast": "",
+  "impact": "High",
+  "previous": "",
+  "title": "FOMC Meeting Minutes"
+ },
  "b74964af0078da25a109@macro-eurusd": {
   "country": "USD",
   "date": "2026-11-17T08:30:00-05:00",
