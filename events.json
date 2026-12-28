@@ -399,6 +399,14 @@
   "previous": "4.1%",
   "title": "Unemployment Rate"
  },
+ "78803b105ce805c4e0bc@macro-eurusd": {
+  "country": "USD",
+  "date": "2026-12-28T09:30:00-05:00",
+  "forecast": "",
+  "impact": "Medium",
+  "previous": "",
+  "title": "President Trump Speaks"
+ },
  "79279910c4e00f60de08@macro-eurusd": {
   "country": "EUR",
   "date": "2026-10-15T06:15:00-04:00",
